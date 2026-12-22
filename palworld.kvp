@@ -90,7 +90,7 @@ App.WakeupMode=Any
 App.ApplicationReadyMode=Immediate
 Console.FilterMatchRegex=(Setting breakpad minidump AppID = 1623730|\[S_API FAIL\] Tried to access Steam interface .* before SteamAPI_Init succeeded\.|Pong)
 Console.FilterMatchReplacement=
-Console.ThrowawayMessageRegex=^.*(?:sentry\.io|sentry\.native\.unreal|x-sentry-auth:|x-sentry-rate-limits:|Sentry dropped data|POST /api/[0-9]+/envelope/|HTTP/2 429).*
+Console.ThrowawayMessageRegex=(?i)^(?:WARNING: Shader.+|\* .*|< .*|> .*|Proxy-Connection:.*|accept:.*|content-type:.*|content-length:.*|Host:.*|user-agent:.*|x-sentry-.*|HTTP/1\.1 200 Connection established|server:.*|date:.*|retry-after:.*|vary:.*|access-control-.*|cross-origin-resource-policy:.*|strict-transport-security:.*|via:.*|alt-svc:.*|\{"detail":".*Sentry.*)
 Console.AppReadyRegex=^.*Running Palworld dedicated server on :\d+$
 Console.UserJoinRegex=^(?:\[[\d-]+ [\d:]+\] \[LOG\] )?(?<username>.+) (?<endpoint>.+?) connected the server\. \(User id: (?<userid>.+?)\)$
 Console.UserLeaveRegex=^(?:\[[\d-]+ [\d:]+\] \[LOG\] )?(?<username>.+) left the server\. \(User id: (?<userid>.+?)\)$
