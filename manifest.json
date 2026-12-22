@@ -1,9 +1,9 @@
 {
-	"id": "ec280171-c67b-4cf8-923f-dc27fea91ee1",
-	"authors": ["CubeCoders Limited", "AMP Community"],
-	"origin": "https://github.com/CubeCoders/AMPTemplates.git",
-	"url": "https://github.com/CubeCoders/AMPTemplates",
+	"id": "bf8d9ee9-3674-45bf-8d9e-e9367485bf9f",
+	"authors": ["mikixiv"],
+	"origin": "https://github.com/mikixiv/AMPTemplates.git",
+	"url": "https://github.com/mikixiv/AMPTemplates",
 	"imagefile": "",
-	"prefix": "",
+	"prefix": "Custom",
 	"repotype": "AppTemplates"
 }

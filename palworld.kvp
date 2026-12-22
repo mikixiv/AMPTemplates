@@ -25,7 +25,7 @@ Meta.ConfigVersion=24
 Meta.ReleaseNotes=Added the Fishing Difficulty Rate, Max Buildings Per Player and Allow Enemy Camps Near Bases settings
 Meta.BreakingReleaseNotes=
 Meta.ImportableExtensions=[]
-Meta.AppConfigId=afacd4b2-eb92-4668-8068-9a9975651f54
+Meta.AppConfigId=ab1836ec-d348-496f-9836-ecd348096f11
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Palworld
 App.RootDir=./palworld/
@@ -90,7 +90,7 @@ App.WakeupMode=Any
 App.ApplicationReadyMode=Immediate
 Console.FilterMatchRegex=(Setting breakpad minidump AppID = 1623730|\[S_API FAIL\] Tried to access Steam interface .* before SteamAPI_Init succeeded\.|Pong)
 Console.FilterMatchReplacement=
-Console.ThrowawayMessageRegex=^(WARNING|ERROR): Shader.+$
+Console.ThrowawayMessageRegex=^.*(?:sentry\.io|sentry\.native\.unreal|x-sentry-auth:|x-sentry-rate-limits:|Sentry dropped data|POST /api/[0-9]+/envelope/|HTTP/2 429).*
 Console.AppReadyRegex=^.*Running Palworld dedicated server on :\d+$
 Console.UserJoinRegex=^(?:\[[\d-]+ [\d:]+\] \[LOG\] )?(?<username>.+) (?<endpoint>.+?) connected the server\. \(User id: (?<userid>.+?)\)$
 Console.UserLeaveRegex=^(?:\[[\d-]+ [\d:]+\] \[LOG\] )?(?<username>.+) left the server\. \(User id: (?<userid>.+?)\)$
